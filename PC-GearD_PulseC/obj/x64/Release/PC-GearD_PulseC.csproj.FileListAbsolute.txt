@@ -1,0 +1,13 @@
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\bin\x64\Release\PC-GearD_PulseC.exe.config
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\bin\x64\Release\PC-GearD_PulseC.exe
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\bin\x64\Release\PC-GearD_PulseC.pdb
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC-GearD_PulseC.csproj.AssemblyReference.cache
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC_GearD_PulseC.Form1.resources
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC_GearD_PulseC.Form2.resources
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC_GearD_PulseC.Form3.resources
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC_GearD_PulseC.Properties.Resources.resources
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC-GearD_PulseC.csproj.GenerateResource.cache
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC-GearD_PulseC.csproj.CoreCompileInputs.cache
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC-GearD_PulseC.exe
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC-GearD_PulseC.pdb
+C:\Users\muroo\Desktop\program (git)\git\PC-GearD_PulseC\PC-GearD_PulseC\obj\x64\Release\PC-GearD_PulseC.exe.config
